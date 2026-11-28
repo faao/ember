@@ -1,0 +1,27 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "GNU",
+	"compiler-id" : "Clang",
+	"compiler-simulate-id" : "",
+	"config" : "",
+	"cxx-modules" : {},
+	"database-info" : null,
+	"dir-cur-bld" : "/home/faao/rodia/cpp/ember/buld/clang/apps/hello",
+	"dir-cur-src" : "/home/faao/rodia/cpp/ember/apps/hello",
+	"dir-top-bld" : "/home/faao/rodia/cpp/ember/buld/clang",
+	"dir-top-src" : "/home/faao/rodia/cpp/ember",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : [],
+	"language" : "CXX",
+	"linked-target-dirs" : [],
+	"module-dir" : "/home/faao/rodia/cpp/ember/buld/clang/apps/hello/CMakeFiles/hello.dir",
+	"sources" : 
+	{
+		"apps/hello/CMakeFiles/hello.dir/main.cpp.o" : 
+		{
+			"language" : "CXX",
+			"source" : "/home/faao/rodia/cpp/ember/apps/hello/main.cpp"
+		}
+	}
+}

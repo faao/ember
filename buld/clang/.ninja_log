@@ -1,0 +1,13 @@
+# ninja log v7
+2	155	1795827070994911235	apps/drill/CMakeFiles/drill.dir/main.cpp.o.ddi	57a42c229be96bc2
+156	173	1795827071163882271	apps/drill/CMakeFiles/drill.dir/CXX.dd	a50fccc4d7723a6a
+156	173	1795827071163882271	apps/drill/CMakeFiles/drill.dir/CXXModules.json	a50fccc4d7723a6a
+156	173	1795827071163882271	apps/drill/CMakeFiles/drill.dir/main.cpp.o.modmap	a50fccc4d7723a6a
+173	231	1795827071163882271	apps/drill/CMakeFiles/drill.dir/main.cpp.o	3767df84f5b1e6f7
+1	253	1795827070990583090	apps/hello/CMakeFiles/hello.dir/main.cpp.o.ddi	9de04c458411f4d4
+253	261	1795827071252727083	apps/hello/CMakeFiles/hello.dir/CXX.dd	44c4f1dd616f7267
+253	261	1795827071252727083	apps/hello/CMakeFiles/hello.dir/CXXModules.json	44c4f1dd616f7267
+253	261	1795827071252727083	apps/hello/CMakeFiles/hello.dir/main.cpp.o.modmap	44c4f1dd616f7267
+231	405	1795827071223437390	apps/drill/drill	6de5715d210cb1c8
+262	634	1795827071252727083	apps/hello/CMakeFiles/hello.dir/main.cpp.o	6dc76c3db99dfe3d
+634	802	1795827071622583036	apps/hello/hello	98c6d2d50a5cc5f9

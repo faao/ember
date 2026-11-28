@@ -1,0 +1,9 @@
+{
+  "revision": 0,
+  "rules": [
+    {
+      "primary-output": "apps/drill/CMakeFiles/drill.dir/main.cpp.o"
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,11 @@
+/home/faao/rodia/cpp/ember/buld/clang/CMakeFiles/test.dir
+/home/faao/rodia/cpp/ember/buld/clang/CMakeFiles/edit_cache.dir
+/home/faao/rodia/cpp/ember/buld/clang/CMakeFiles/rebuild_cache.dir
+/home/faao/rodia/cpp/ember/buld/clang/apps/hello/CMakeFiles/hello.dir
+/home/faao/rodia/cpp/ember/buld/clang/apps/hello/CMakeFiles/test.dir
+/home/faao/rodia/cpp/ember/buld/clang/apps/hello/CMakeFiles/edit_cache.dir
+/home/faao/rodia/cpp/ember/buld/clang/apps/hello/CMakeFiles/rebuild_cache.dir
+/home/faao/rodia/cpp/ember/buld/clang/apps/drill/CMakeFiles/drill.dir
+/home/faao/rodia/cpp/ember/buld/clang/apps/drill/CMakeFiles/test.dir
+/home/faao/rodia/cpp/ember/buld/clang/apps/drill/CMakeFiles/edit_cache.dir
+/home/faao/rodia/cpp/ember/buld/clang/apps/drill/CMakeFiles/rebuild_cache.dir

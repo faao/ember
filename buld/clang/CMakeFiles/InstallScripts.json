@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/faao/rodia/cpp/ember/buld/clang/cmake_install.cmake",
+		"/home/faao/rodia/cpp/ember/buld/clang/apps/hello/cmake_install.cmake",
+		"/home/faao/rodia/cpp/ember/buld/clang/apps/drill/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

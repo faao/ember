@@ -1,0 +1,57 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "base",
+      "hidden": true,
+      "generator": "Ninja",
+      "cacheVariables": {
+        "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
+      }
+    },
+    {
+      "name": "debug",
+      "displayName": "Debug + ASan/UBSan",
+      "inherits": "base",
+      "binaryDir": "${sourceDir}/build/debug",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "EMBER_SANITIZE": "ON"
+      }
+    },
+    {
+      "name": "debug-plain",
+      "displayName": "Debug, no sanitizers (for GDB)",
+      "inherits": "base",
+      "binaryDir": "${sourceDir}/build/debug-plain",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug"
+      }
+    },
+    {
+      "name": "release",
+      "displayName": "Release",
+      "inherits": "base",
+      "binaryDir": "${sourceDir}/build/release",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release"
+      }
+    },
+    {
+      "name": "docker-debug",
+      "displayName": "Debug + ASan/UBSan (inside the dev container)",
+      "inherits": "debug",
+      "binaryDir": "${sourceDir}/build-docker/debug"
+    }
+  ],
+  "buildPresets": [
+    { "name": "debug", "configurePreset": "debug" },
+    { "name": "debug-plain", "configurePreset": "debug-plain" },
+    { "name": "release", "configurePreset": "release" },
+    { "name": "docker-debug", "configurePreset": "docker-debug" }
+  ],
+  "testPresets": [
+    { "name": "debug", "configurePreset": "debug", "output": { "outputOnFailure": true } },
+    { "name": "docker-debug", "configurePreset": "docker-debug", "output": { "outputOnFailure": true } }
+  ]
+}
